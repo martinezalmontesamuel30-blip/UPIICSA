@@ -1,2 +1,2 @@
-- name: OpenAI Codex Security
-  uses: openai/codex-security@npm-v0.12.1
+- name: OpenAI Codex Code Generator
+  uses: lemonberrylabs/openai-codex-action@v0.3.0
